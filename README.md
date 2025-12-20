@@ -50,12 +50,35 @@ Figure -02 HALF Subtractor
 
 **Program:**
 
-/* Program to design a half adder and full adder circuit and verify its truth table in quartus using Verilog programming.
+Program to design a half adder and full adder circuit and verify its truth table in quartus using Verilog programming.
+```
+module ex3(a,b,s1,c1,d1,b1);
+input a,b;
+output s1,c1,d1,b1;
+assign s1=a^b;
+assign c1=a&b;
+assign d1=a^b;
+assign b1=a&b;
+endmodule
+```
 
-Developed by: RegisterNumber:*/
+Developed by:INDHUJA.K
+
+RegisterNumber:25018219
 
 **RTL Schematic**
 
-**Output/TIMING Waveform**
+<img width="1920" height="1080" alt="Screenshot (80)" src="https://github.com/user-attachments/assets/a5e013e3-b040-4108-af28-d1c2d21cd8f2" />
+
+**Output**
+
+![WhatsApp Image 2025-12-20 at 6 55 21 AM](https://github.com/user-attachments/assets/b8243a68-9a46-4b18-b0a9-d0050b75f004)
+
+
+**TIMING Waveform**
+
+<img width="1920" height="1080" alt="Screenshot (81)" src="https://github.com/user-attachments/assets/cc2c0a20-5f4d-41eb-bec4-aa130bd2037d" />
 
 **Result:**
+
+Implementation-of-Half-Adder-and-Half Subtractor-circuit is designed and verified successfully.
